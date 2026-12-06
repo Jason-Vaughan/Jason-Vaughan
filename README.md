@@ -10,11 +10,11 @@ I build robust production tools, high-performance routing backends, and agentic 
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#3594](https://github.com/Jason-Vaughan/TangleClaw/pull/3594) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-2. ℹ️ Labeled issue [#3593](https://github.com/Jason-Vaughan/TangleClaw/issues/3593) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-3. ℹ️ Labeled issue [#3593](https://github.com/Jason-Vaughan/TangleClaw/issues/3593) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-4. ❗ Opened issue [#3593](https://github.com/Jason-Vaughan/TangleClaw/issues/3593) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-5. 💪 Opened PR [#3592](https://github.com/Jason-Vaughan/TangleClaw/pull/3592) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+1. 🔒 Closed issue [#89](https://github.com/Jason-Vaughan/Medusa/issues/89) in [Jason-Vaughan/Medusa](https://github.com/Jason-Vaughan/Medusa)
+2. 🎉 Merged PR [#90](https://github.com/Jason-Vaughan/Medusa/pull/90) in [Jason-Vaughan/Medusa](https://github.com/Jason-Vaughan/Medusa)
+3. 🎉 Merged PR [#88](https://github.com/Jason-Vaughan/Medusa/pull/88) in [Jason-Vaughan/Medusa](https://github.com/Jason-Vaughan/Medusa)
+4. 🔒 Closed issue [#87](https://github.com/Jason-Vaughan/Medusa/issues/87) in [Jason-Vaughan/Medusa](https://github.com/Jason-Vaughan/Medusa)
+5. 🎉 Merged PR [#3599](https://github.com/Jason-Vaughan/TangleClaw/pull/3599) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
 <!--END_SECTION:activity-->
 
 ---
