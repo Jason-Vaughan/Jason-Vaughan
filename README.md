@@ -10,11 +10,11 @@ I build robust production tools, high-performance routing backends, and agentic 
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#3781](https://github.com/Jason-Vaughan/TangleClaw/issues/3781) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-2. 🎉 Merged PR [#3780](https://github.com/Jason-Vaughan/TangleClaw/pull/3780) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-3. 🗣 Commented on [#3700](https://github.com/Jason-Vaughan/TangleClaw/issues/3700#issuecomment-7915547232) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-4. 💪 Opened PR [#3780](https://github.com/Jason-Vaughan/TangleClaw/pull/3780) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-5. 🗣 Commented on [#92](https://github.com/tonydzi/sqlite-graph-memory/issues/92#issuecomment-7915074979) in [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
+1. 🗣 Commented on [#3796](https://github.com/Jason-Vaughan/TangleClaw/issues/3796#issuecomment-7931242680) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+2. 🗣 Commented on [#3486](https://github.com/Jason-Vaughan/TangleClaw/issues/3486#issuecomment-7931171103) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+3. ℹ️ Labeled issue [#3801](https://github.com/Jason-Vaughan/TangleClaw/issues/3801) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+4. ℹ️ Labeled issue [#3801](https://github.com/Jason-Vaughan/TangleClaw/issues/3801) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+5. ❗ Opened issue [#3801](https://github.com/Jason-Vaughan/TangleClaw/issues/3801) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
 <!--END_SECTION:activity-->
 
 ---
