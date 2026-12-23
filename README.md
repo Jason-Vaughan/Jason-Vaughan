@@ -10,11 +10,11 @@ I build robust production tools, high-performance routing backends, and agentic 
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#3818](https://github.com/Jason-Vaughan/TangleClaw/pull/3818) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-2. 🔒 Closed issue [#3825](https://github.com/Jason-Vaughan/TangleClaw/issues/3825) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-3. 🔒 Closed issue [#3823](https://github.com/Jason-Vaughan/TangleClaw/issues/3823) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-4. 🔒 Closed issue [#3822](https://github.com/Jason-Vaughan/TangleClaw/issues/3822) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-5. 🎉 Merged PR [#3828](https://github.com/Jason-Vaughan/TangleClaw/pull/3828) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+1. ℹ️ Labeled issue [#3892](https://github.com/Jason-Vaughan/TangleClaw/issues/3892) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+2. ❗ Opened issue [#3892](https://github.com/Jason-Vaughan/TangleClaw/issues/3892) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+3. ℹ️ Labeled issue [#3891](https://github.com/Jason-Vaughan/TangleClaw/issues/3891) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+4. ❗ Opened issue [#3891](https://github.com/Jason-Vaughan/TangleClaw/issues/3891) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+5. ❗ Opened issue [#3890](https://github.com/Jason-Vaughan/TangleClaw/issues/3890) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
 <!--END_SECTION:activity-->
 
 ---
