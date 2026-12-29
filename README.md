@@ -10,11 +10,11 @@ I build robust production tools, high-performance routing backends, and agentic 
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#4414](https://github.com/Jason-Vaughan/TangleClaw/issues/4414#issuecomment-8180224919) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-2. 🗣 Commented on [#4408](https://github.com/Jason-Vaughan/TangleClaw/issues/4408#issuecomment-8180224585) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-3. 🗣 Commented on [#4407](https://github.com/Jason-Vaughan/TangleClaw/issues/4407#issuecomment-8180224287) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-4. 🗣 Commented on [#4376](https://github.com/Jason-Vaughan/TangleClaw/issues/4376#issuecomment-8180223961) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
-5. 🔒 Closed issue [#4423](https://github.com/Jason-Vaughan/TangleClaw/issues/4423) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+1. 🚀 Published release [TangleGlass 0.7.0-rc.5 (test version)](https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.5) in [Jason-Vaughan/tangleglass-releases](https://github.com/Jason-Vaughan/tangleglass-releases)
+2. 💪 Opened PR [#146](https://github.com/Jason-Vaughan/TangleArk/pull/146) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+3. 🗣 Commented on [#88](https://github.com/Jason-Vaughan/TangleArk/issues/88#issuecomment-8201780209) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+4. 🎉 Merged PR [#145](https://github.com/Jason-Vaughan/TangleArk/pull/145) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+5. 💪 Opened PR [#145](https://github.com/Jason-Vaughan/TangleArk/pull/145) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
 <!--END_SECTION:activity-->
 
 ---
