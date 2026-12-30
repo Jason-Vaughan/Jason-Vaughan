@@ -10,11 +10,11 @@ I build robust production tools, high-performance routing backends, and agentic 
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [TangleGlass 0.7.0-rc.7 (test version)](https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.7) in [Jason-Vaughan/tangleglass-releases](https://github.com/Jason-Vaughan/tangleglass-releases)
-2. 🗣 Commented on [#184](https://github.com/tonydzi/sqlite-graph-memory/issues/184#issuecomment-8211291211) in [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
-3. 🎉 Merged PR [#158](https://github.com/Jason-Vaughan/TangleArk/pull/158) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
-4. 💪 Opened PR [#158](https://github.com/Jason-Vaughan/TangleArk/pull/158) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
-5. 🎉 Merged PR [#157](https://github.com/Jason-Vaughan/TangleArk/pull/157) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+1. 🎉 Merged PR [#4480](https://github.com/Jason-Vaughan/TangleClaw/pull/4480) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+2. 🔒 Closed issue [#4464](https://github.com/Jason-Vaughan/TangleClaw/issues/4464) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+3. ℹ️ Labeled PR [#4480](https://github.com/Jason-Vaughan/TangleClaw/pull/4480) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+4. 💪 Opened PR [#4480](https://github.com/Jason-Vaughan/TangleClaw/pull/4480) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
+5. 🔒 Closed issue [#4465](https://github.com/Jason-Vaughan/TangleClaw/issues/4465) in [Jason-Vaughan/TangleClaw](https://github.com/Jason-Vaughan/TangleClaw)
 <!--END_SECTION:activity-->
 
 ---
