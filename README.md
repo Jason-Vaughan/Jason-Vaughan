@@ -10,11 +10,11 @@ I build robust production tools, high-performance routing backends, and agentic 
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [TangleGlass 0.7.0-rc.5 (test version)](https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.5) in [Jason-Vaughan/tangleglass-releases](https://github.com/Jason-Vaughan/tangleglass-releases)
-2. 💪 Opened PR [#146](https://github.com/Jason-Vaughan/TangleArk/pull/146) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
-3. 🗣 Commented on [#88](https://github.com/Jason-Vaughan/TangleArk/issues/88#issuecomment-8201780209) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
-4. 🎉 Merged PR [#145](https://github.com/Jason-Vaughan/TangleArk/pull/145) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
-5. 💪 Opened PR [#145](https://github.com/Jason-Vaughan/TangleArk/pull/145) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+1. 🚀 Published release [TangleGlass 0.7.0-rc.7 (test version)](https://github.com/Jason-Vaughan/tangleglass-releases/releases/tag/v0.7.0-rc.7) in [Jason-Vaughan/tangleglass-releases](https://github.com/Jason-Vaughan/tangleglass-releases)
+2. 🗣 Commented on [#184](https://github.com/tonydzi/sqlite-graph-memory/issues/184#issuecomment-8211291211) in [tonydzi/sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
+3. 🎉 Merged PR [#158](https://github.com/Jason-Vaughan/TangleArk/pull/158) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+4. 💪 Opened PR [#158](https://github.com/Jason-Vaughan/TangleArk/pull/158) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
+5. 🎉 Merged PR [#157](https://github.com/Jason-Vaughan/TangleArk/pull/157) in [Jason-Vaughan/TangleArk](https://github.com/Jason-Vaughan/TangleArk)
 <!--END_SECTION:activity-->
 
 ---
